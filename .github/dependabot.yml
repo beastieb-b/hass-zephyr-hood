@@ -11,6 +11,9 @@ updates:
     schedule:
       interval: "weekly"
     ignore:
-      # homeassistant is pinned by pytest-homeassistant-custom-component and
-      # moves only when that package is bumped
+      # pytest-homeassistant-custom-component pins exact versions of these, so
+      # they cannot be bumped on their own and move only when that package is
+      # bumped
       - dependency-name: "homeassistant"
+      - dependency-name: "pytest"
+      - dependency-name: "pytest-asyncio"
