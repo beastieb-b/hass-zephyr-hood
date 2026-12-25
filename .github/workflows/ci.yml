@@ -50,7 +50,7 @@ jobs:
         with:
           python-version: "3.14"
       - name: Install uv
-        uses: astral-sh/setup-uv@0c5e2b8115b80b4c7c5ddf6ffdd634974642d182 # v5.4.1
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       # The lock file tracks a recent Home Assistant. This job installs the
       # minimum supported release from hacs.json, plus the integration's own
       # requirements from manifest.json, without the lock file.
